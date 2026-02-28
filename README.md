@@ -1,3 +1,5 @@
+[中文](README.zh-CN.md) | English
+
 # Love Recipe
 
 Private recipe and affection-ledger web app for couples/families.
