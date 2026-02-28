@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #f6e8d5;
+  --color-primary: #e47a6b;
+  --color-accent: #7a9e7e;
+  --color-text: #2f2a26;
+  --color-paper: #fff8ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at 20% 10%, rgba(228, 122, 107, 0.16), transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(122, 158, 126, 0.2), transparent 42%),
+    linear-gradient(180deg, #fef5e8 0%, var(--color-bg) 100%);
+  min-height: 100vh;
+}
+
+.paper-card {
+  background: linear-gradient(165deg, rgba(255, 248, 238, 0.98), rgba(250, 238, 221, 0.94));
+  border: 1px solid rgba(47, 42, 38, 0.09);
+  box-shadow: 0 10px 24px rgba(47, 42, 38, 0.12);
+  border-radius: 20px;
+}
+
+.stamp-button {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.stamp-button:hover {
+  transform: translateY(-1px);
+}
+
+.stamp-button:active {
+  transform: translateY(2px);
+}
+
